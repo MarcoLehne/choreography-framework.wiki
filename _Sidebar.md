@@ -1,5 +1,5 @@
 - [Introduction](wiki/Introduction)
 - [Getting Started](wiki/GettingStarted)
-- [Main Features](wiki/MainFeatures)
+- [Main Features](wiki/Main Features)
 - [Aesthetic Concept](wiki/AestheticConcept)
 - [Chatbot Interaction and Parameters](wiki/ChatBotInteractionAndParameters)
