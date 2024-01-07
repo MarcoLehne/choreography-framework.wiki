@@ -1,1 +1,1 @@
-this will contain known issues
+The official google colab does not correctly import the prompts from a settings file. Please enter the prompts into the colab separately.
